@@ -908,7 +908,9 @@ a {
   .page-hero h1 {
     font-size: 34px;
     line-height: 1.05;
-    word-break: break-all;
+    line-break: strict;
+    text-wrap: balance;
+    word-break: normal;
   }
 
   .hero-proof,
